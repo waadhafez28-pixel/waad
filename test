@@ -1,0 +1,50 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string studentName;
+    int numberOfSubjects;
+    double total = 0;
+    double average;
+
+    cout << "Enter student name: ";
+    getline(cin, studentName);
+
+    cout << "Enter number of subjects: ";
+    cin >> numberOfSubjects;
+
+    for (int i = 1; i <= numberOfSubjects; i++) {
+        double mark;
+        cout << "Enter mark for subject " << i << ": ";
+        cin >> mark;
+
+        total = total + mark
+    }
+
+    average = total / numberOfSubjects;
+
+    cout << "\nStudent: " << studentName << endl;
+    cout << "Total marks: " << total << endl;
+    cout << "Average: " << average << endl;
+
+    if (average >= 50) {
+        cout << "Result: Pass" << endl;
+    } else {
+        cout << "Result: Fail" << endl
+    }
+
+    if (average >= 90) {
+        cout << "Grade: A" << endl;
+    } else if (average >= 80) {
+        cout << "Grade: B" << endl;
+    } else if (average >= 70) {
+        cout << "Grade: C" << endl;
+    } else if (average >= 60) {
+        cout << "Grade: D" << endl;
+    } else {
+        cout << "Grade: F" << endl;
+    }
+
+    return 0;
+}
